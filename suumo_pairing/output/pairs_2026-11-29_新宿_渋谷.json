@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-11-29",
+  "area_pair_used": "新宿区-渋谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「新宿御苑前」徒歩6分☆犬猫2匹まで飼育可♪10階のリノベ済1LDK!",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22157135/"
+      },
+      "property_b": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22230753/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【即日内覧予約可】売主グループ直接販売リノベーション物件",
+        "price_jpy": 49800000,
+        "room_type": "1K",
+        "area_sqm": 25.13,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21767666/"
+      },
+      "property_b": {
+        "name": "◇幡ヶ谷駅徒歩1分×専用テラス。三井不動産旧分譲「パークリュクス」◇",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 28.41,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21976071/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆当日案内OK◆頭金0円可◆駅１分◆新耐震◆管理体制◎◆オートロックあり",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 40.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22282005/"
+      },
+      "property_b": {
+        "name": "北参道駅徒歩２分■複数路線利用可■１ＬＤＫ■リノベーション済■管理体制良好",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 32.69,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22283878/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【当日内覧可】新耐震基準×南東向き×豊富な収納スペース×リノベ後・未入居",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21992215/"
+      },
+      "property_b": {
+        "name": "秀和レジデンス｜渋谷区猿楽町｜代官山徒歩5分｜夜間オートロック｜ペット可",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22277946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "大京穴吹不動産が売主のリノベーション物件「Renoα（リノアルファ）」",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.65,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21331778/"
+      },
+      "property_b": {
+        "name": "当社専任物件□2015年リノベ□ペット可□事務所利用可□夜間オートロック",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_20590783/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "大京穴吹不動産が売主のリノベーション物件「Renoα（リノアルファ）」",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.65,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21331778/"
+      },
+      "property_b": {
+        "name": "秀和レジデンス｜渋谷区猿楽町｜代官山徒歩5分｜夜間オートロック｜ペット可",
+        "price_jpy": 52800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22277946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "オープンハウス開催（予約制）お気軽にお問合せください。",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_78807593/"
+      },
+      "property_b": {
+        "name": "－大京穴吹不動産－室内リフォーム履有×角住戸×ペット飼育可（細則有）",
+        "price_jpy": 54800000,
+        "room_type": "1DK",
+        "area_sqm": 43.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21679525/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "新耐震基準適合のフルリノベーション物件。",
+        "price_jpy": 57800000,
+        "room_type": "1LDK",
+        "area_sqm": 52.17,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21425575/"
+      },
+      "property_b": {
+        "name": "◆第２エビスハイツ◆恵比寿駅4分◆フルリノベーション◆ホテルライクな内装",
+        "price_jpy": 57800000,
+        "room_type": "1LDK",
+        "area_sqm": 48.52,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_78457345/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■　即！見学　■■■【金利に差がつく！】頭金ゼロ可能／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "2LDK",
+        "area_sqm": 50.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22121301/"
+      },
+      "property_b": {
+        "name": "充実のＷＩＣで空間広々！都心感と緑豊かな住環境を享受する１ＬＤＫ。",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21883383/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの神楽坂エリア☆「江戸川橋」駅徒歩3分♪南向き3階の2LDK!",
+        "price_jpy": 59800000,
+        "room_type": "2LDK",
+        "area_sqm": 50.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22157388/"
+      },
+      "property_b": {
+        "name": "充実のＷＩＣで空間広々！都心感と緑豊かな住環境を享受する１ＬＤＫ。",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21883383/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
