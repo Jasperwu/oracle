@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-11-30",
+  "area_pair_used": "港区-渋谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■　即！見学　■■■【金利に差がつく！】頭金ゼロ可能／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 26.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21832400/"
+      },
+      "property_b": {
+        "name": "◇幡ヶ谷駅徒歩1分×専用テラス。三井不動産旧分譲「パークリュクス」◇",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 28.41,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21976071/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4駅5路線利用可能×リノベーション物件",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 26.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21797096/"
+      },
+      "property_b": {
+        "name": "◇幡ヶ谷駅徒歩1分×専用テラス。三井不動産旧分譲「パークリュクス」◇",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 28.41,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21976071/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【当日内覧可能です】フルリノベ×開放的な角住戸×南西向きの明るい住まい",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 37.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21988463/"
+      },
+      "property_b": {
+        "name": "北参道駅徒歩２分■複数路線利用可■１ＬＤＫ■リノベーション済■管理体制良好",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 32.69,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22283878/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【当日内覧可能です】フルリノベ×開放的な角住戸×南西向きの明るい住まい",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 37.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21988463/"
+      },
+      "property_b": {
+        "name": "◆◆5日（土）・6日（日）の当日見学OK◆◆新規リノベ×ペット",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.18,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22289139/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "－大京穴吹不動産－室内リフォーム履有×角住戸×ペット飼育可（細則有）",
+        "price_jpy": 54800000,
+        "room_type": "1DK",
+        "area_sqm": 43.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21679525/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－大京穴吹不動産－事務所利用可×再開発エリア近接×リノベーション履歴有",
+        "price_jpy": 54980000,
+        "room_type": "1LDK",
+        "area_sqm": 34.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21855904/"
+      },
+      "property_b": {
+        "name": "渋谷駅徒歩14分■複数路線利用可■角部屋■リフォーム■陽当たり良好",
+        "price_jpy": 54980000,
+        "room_type": "1DK",
+        "area_sqm": 36.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21862798/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－大京穴吹不動産－事務所利用可×再開発エリア近接×リノベーション履歴有",
+        "price_jpy": 54980000,
+        "room_type": "1LDK",
+        "area_sqm": 34.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21855904/"
+      },
+      "property_b": {
+        "name": "11/19価格下がりました 5699万より200万円↓ 初購入をやさしくサポートします",
+        "price_jpy": 54990000,
+        "room_type": "1LDK",
+        "area_sqm": 41.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22254780/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－大京穴吹不動産－事務所利用可×再開発エリア近接×リノベーション履歴有",
+        "price_jpy": 54980000,
+        "room_type": "1LDK",
+        "area_sqm": 34.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21855904/"
+      },
+      "property_b": {
+        "name": "■売主グループ会社につき優先案内可能■内覧予約の方に限定資料さしあげます",
+        "price_jpy": 54990000,
+        "room_type": "1LDK",
+        "area_sqm": 41.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21048728/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "赤坂見附歩５分×最上階南東角住戸！事務所利用も可能なリノベ美邸 1DK",
+        "price_jpy": 54990000,
+        "room_type": "1DK",
+        "area_sqm": 37.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21745988/"
+      },
+      "property_b": {
+        "name": "11/19価格下がりました 5699万より200万円↓ 初購入をやさしくサポートします",
+        "price_jpy": 54990000,
+        "room_type": "1LDK",
+        "area_sqm": 41.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22254780/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "赤坂見附歩５分×最上階南東角住戸！事務所利用も可能なリノベ美邸 1DK",
+        "price_jpy": 54990000,
+        "room_type": "1DK",
+        "area_sqm": 37.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21745988/"
+      },
+      "property_b": {
+        "name": "■売主グループ会社につき優先案内可能■内覧予約の方に限定資料さしあげます",
+        "price_jpy": 54990000,
+        "room_type": "1LDK",
+        "area_sqm": 41.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21048728/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
