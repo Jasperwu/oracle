@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-02",
+  "area_pair_used": "渋谷区-世田谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「幡ヶ谷駅」徒歩10分。商店街を抜けた先に佇む、渋谷区のデザイナーズ物件。",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.42,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22311272/"
+      },
+      "property_b": {
+        "name": "2018年リノベーション履歴あり！最上階×角部屋！充実した仕様・設備♪",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 47.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21489637/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21378947/"
+      },
+      "property_b": {
+        "name": "●新規リノベーション済み物件【2026年11月完成】",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 32.62,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22143273/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■最上階・三方向角住戸につき採光・眺望良好！■内装リノベーション実施済",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21339960/"
+      },
+      "property_b": {
+        "name": "●新規リノベーション済み物件【2026年11月完成】",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 32.62,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22143273/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆広尾駅徒歩7分☆恵比寿駅も徒歩10分♪最上階3面角部屋が魅力の3680万円！",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22254546/"
+      },
+      "property_b": {
+        "name": "●新規リノベーション済み物件【2026年11月完成】",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 32.62,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22143273/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "新規内装リノベーション！２階南側バルコニーにつき日照良好！",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22242317/"
+      },
+      "property_b": {
+        "name": "●新規リノベーション済み物件【2026年11月完成】",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 32.62,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22143273/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22310861/"
+      },
+      "property_b": {
+        "name": "■角住戸につき採光良好■新規内装リフォーム実施（2027年1月完成予定）",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22147066/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22310861/"
+      },
+      "property_b": {
+        "name": "■「池尻大橋」駅まで徒歩5分の好立地■リノベーション後引渡し物件",
+        "price_jpy": 38800000,
+        "room_type": "1DK",
+        "area_sqm": 28.38,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22200943/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "property_b": {
+        "name": "■角住戸につき採光良好■新規内装リフォーム実施（2027年1月完成予定）",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22147066/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "property_b": {
+        "name": "■「池尻大橋」駅まで徒歩5分の好立地■リノベーション後引渡し物件",
+        "price_jpy": 38800000,
+        "room_type": "1DK",
+        "area_sqm": 28.38,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22200943/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "■ 当日ご見学可能  ■駅チカ1分×新規リノベ×渋谷まで1駅の利便性",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 50.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21971799/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
