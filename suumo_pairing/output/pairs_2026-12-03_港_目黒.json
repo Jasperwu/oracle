@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-03",
+  "area_pair_used": "港区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "【即内見可・定休日無し】◇最上階5階ペントハウス◆リノベーション済み",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 31.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22212620/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21829178/"
+      },
+      "property_b": {
+        "name": "☆学芸大学駅徒歩5分☆朝はテラスでコーヒーを♪南向きの専用庭付き1LDK",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22312281/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21829178/"
+      },
+      "property_b": {
+        "name": "【　ハイツ鷹番　】～南向き♪階下への足音を気にせず生活できる1階住戸～",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21950073/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21829178/"
+      },
+      "property_b": {
+        "name": "【12/3～12/7 即日内覧会開催】リノベ済×【学芸大学】徒歩7分!!",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22303209/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「浜松町」7分 1階には23時まで営業のまいばすけっとあり！資料送ります♪",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22311731/"
+      },
+      "property_b": {
+        "name": "☆学芸大学駅徒歩5分☆朝はテラスでコーヒーを♪南向きの専用庭付き1LDK",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22312281/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「浜松町」7分 1階には23時まで営業のまいばすけっとあり！資料送ります♪",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22311731/"
+      },
+      "property_b": {
+        "name": "【　ハイツ鷹番　】～南向き♪階下への足音を気にせず生活できる1階住戸～",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21950073/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「浜松町」7分 1階には23時まで営業のまいばすけっとあり！資料送ります♪",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22311731/"
+      },
+      "property_b": {
+        "name": "【12/3～12/7 即日内覧会開催】リノベ済×【学芸大学】徒歩7分!!",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22303209/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【　マリンシティダイヤモンドパレス　】陽当りの良い南向き1LDKの角住戸♪",
+        "price_jpy": 45980000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22058324/"
+      },
+      "property_b": {
+        "name": "【即入居可】目黒駅12分/不動前駅15分！２階1LDKデザインリフォーム済み☆",
+        "price_jpy": 45990000,
+        "room_type": "1LDK",
+        "area_sqm": 39.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22025503/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×８階南向き住戸－",
+        "price_jpy": 45980000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21222508/"
+      },
+      "property_b": {
+        "name": "【即入居可】目黒駅12分/不動前駅15分！２階1LDKデザインリフォーム済み☆",
+        "price_jpy": 45990000,
+        "room_type": "1LDK",
+        "area_sqm": 39.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22025503/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 45990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "【即入居可】目黒駅12分/不動前駅15分！２階1LDKデザインリフォーム済み☆",
+        "price_jpy": 45990000,
+        "room_type": "1LDK",
+        "area_sqm": 39.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22025503/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
