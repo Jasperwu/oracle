@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-04",
+  "area_pair_used": "渋谷区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～都心へのアクセスと暮らしやすさを兼ね備えた住環境～",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22305597/"
+      },
+      "property_b": {
+        "name": "■2025年4月内装リノベーション実施済■室内コンディション良好です！",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21512156/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆広尾駅徒歩7分☆恵比寿駅も徒歩10分♪最上階3面角部屋が魅力の3680万円！",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22254546/"
+      },
+      "property_b": {
+        "name": "☆上目黒で43.06㎡が3680万円♪6帖の洋室が2部屋そろうリフォーム済みのお部屋",
+        "price_jpy": 36800000,
+        "room_type": "2DK",
+        "area_sqm": 43.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22310893/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.86,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21378947/"
+      },
+      "property_b": {
+        "name": "☆上目黒で43.06㎡が3680万円♪6帖の洋室が2部屋そろうリフォーム済みのお部屋",
+        "price_jpy": 36800000,
+        "room_type": "2DK",
+        "area_sqm": 43.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22310893/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21958654/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "「自由が丘」徒歩5分☆約45㎡の角部屋1LDK！WIC2つ・本日見学可能",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22157397/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "目黒・中目黒が生活圏！東急ストア・ライフ徒歩4分圏 ペットと寛ぐ14帖LDK",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22300560/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "【本日見学可能】自由が丘駅徒歩5分×角部屋×計2.2帖のWIC×フルリノベ",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21981248/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "角住戸■複数路線利用可■即入居可■リフォーム済■ＷＩＣ２個有■事務所可",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22299172/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "自由が丘の街を身近に、開放感あふれる角部屋3階・角部屋・45.25㎡",
+        "price_jpy": 49800000,
+        "room_type": "2DK",
+        "area_sqm": 45.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22090052/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「幡ヶ谷駅」徒歩2分 「代々木上原」も徒歩12分 ペット飼育可能です",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22311189/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21958654/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
