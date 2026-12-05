@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-05",
+  "area_pair_used": "新宿区-中野区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆今年最後の住まい探しに☆12月5日・117日すぐにご案内可能♪",
+        "price_jpy": 31800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22311121/"
+      },
+      "property_b": {
+        "name": "東中野５（落合駅） 3180万円",
+        "price_jpy": 31800000,
+        "room_type": "1DK",
+        "area_sqm": 38.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21667035/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆今年最後の住まい探しに☆12月5日・6日すぐにご案内可能です♪",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22342666/"
+      },
+      "property_b": {
+        "name": "New「沼袋駅」徒歩8分月々10万円台から始まる新生活※ご送迎可能♪",
+        "price_jpy": 36800000,
+        "room_type": "2DK",
+        "area_sqm": 48.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21946398/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆今年最後の住まい探しに☆12月5日・6日すぐにご案内可能です♪",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22342666/"
+      },
+      "property_b": {
+        "name": "本町３（中野坂上駅） 3680万円",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.43,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22267833/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 36900000,
+        "room_type": "1K",
+        "area_sqm": 35.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22308945/"
+      },
+      "property_b": {
+        "name": "弥生町５（中野富士見町駅） 3690万円",
+        "price_jpy": 36900000,
+        "room_type": "2DK",
+        "area_sqm": 43.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22187029/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "内見無料！送迎無料！FP相談無料！住宅ローン事前審査無料！",
+        "price_jpy": 36900000,
+        "room_type": "1K",
+        "area_sqm": 35.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22337764/"
+      },
+      "property_b": {
+        "name": "弥生町５（中野富士見町駅） 3690万円",
+        "price_jpy": 36900000,
+        "room_type": "2DK",
+        "area_sqm": 43.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22187029/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆年内に理想の住まい探し☆12月5日・34日すぐにご内覧可能♪",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22157135/"
+      },
+      "property_b": {
+        "name": "≪当日内見予約可能≫空と風を独り占め！最上階フルリノベ空間",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.61,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21912454/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆見学予約受付中◆東新宿駅、西武新宿駅、大久保駅、新大久保駅利用可能！",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 46.51,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20765366/"
+      },
+      "property_b": {
+        "name": "≪当日内見予約可能≫空と風を独り占め！最上階フルリノベ空間",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.61,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21912454/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21633553/"
+      },
+      "property_b": {
+        "name": "中央２（中野坂上駅） 4180万円",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21906438/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21633553/"
+      },
+      "property_b": {
+        "name": "≪ご内覧予約承り中≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1DK",
+        "area_sqm": 39.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21924807/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21633553/"
+      },
+      "property_b": {
+        "name": "中央２（中野坂上駅） 4180万円",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21918479/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
