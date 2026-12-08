@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-08",
+  "area_pair_used": "千代田区-中央区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "大京穴吹不動産が売主のリノベーション物件×ペット飼育可",
+        "price_jpy": 56980000,
+        "room_type": "1K",
+        "area_sqm": 31.22,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_21531327/"
+      },
+      "property_b": {
+        "name": "■売主グループ会社につき優先案内可能■内覧予約の方に限定資料さしあげます",
+        "price_jpy": 56990000,
+        "room_type": "1LDK",
+        "area_sqm": 34.88,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21848614/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22269814/"
+      },
+      "property_b": {
+        "name": "「大手町駅」直通4分、「水道橋駅」歩2分 『日本橋エリア』が生活圏の1LDK!",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22311878/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22269814/"
+      },
+      "property_b": {
+        "name": "◆当日案内OK◆頭金0円可◆駅６分◆南方角部屋◆リノベ済◆ペット可",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22225718/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆◆12日（土）・13日（日）の当日見学OK◆◆最上階×角住戸",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22332069/"
+      },
+      "property_b": {
+        "name": "「浜町駅」徒歩3分の角部屋1LDK☆緑豊かな「浜町公園」がすぐ近くです！",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22310879/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆◆12日（土）・13日（日）の当日見学OK◆◆最上階×角住戸",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22332069/"
+      },
+      "property_b": {
+        "name": "築地４（東銀座駅） 4980万円",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22120528/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆◆12日（土）・13日（日）の当日見学OK◆◆最上階×角住戸",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22332069/"
+      },
+      "property_b": {
+        "name": "【当社売主】浜町公園が普段の散歩道。都会の利便と自然が交差する心地よい拠点",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21811413/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "神田神保町２（神保町駅） 3480万円",
+        "price_jpy": 34800000,
+        "room_type": "ワンルーム",
+        "area_sqm": 30.87,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_21686230/"
+      },
+      "property_b": {
+        "name": "八丁堀駅徒歩3分！事務所利用可！投資用・セカンドハウスにも利用できます！",
+        "price_jpy": 34800000,
+        "room_type": "ワンルーム",
+        "area_sqm": 32.47,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22334343/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22238858/"
+      },
+      "property_b": {
+        "name": "「浜町駅」徒歩3分の角部屋1LDK☆緑豊かな「浜町公園」がすぐ近くです！",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22310879/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22238858/"
+      },
+      "property_b": {
+        "name": "築地４（東銀座駅） 4980万円",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22120528/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22238858/"
+      },
+      "property_b": {
+        "name": "【当社売主】浜町公園が普段の散歩道。都会の利便と自然が交差する心地よい拠点",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_21811413/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
