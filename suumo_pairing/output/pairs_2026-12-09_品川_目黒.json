@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-09",
+  "area_pair_used": "品川区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■6路線2駅利用可■7階部分角住戸につき採光良好！",
+        "price_jpy": 35800000,
+        "room_type": "2DK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22276843/"
+      },
+      "property_b": {
+        "name": "■2025年4月内装リノベーション実施済■室内コンディション良好です！",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21512156/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【　目黒ハイホーム　】アクセス良好◎開放感のある角住戸！通風良好な2DK",
+        "price_jpy": 35800000,
+        "room_type": "2DK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22268985/"
+      },
+      "property_b": {
+        "name": "■2025年4月内装リノベーション実施済■室内コンディション良好です！",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21512156/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆人気の目黒エリア☆駅徒歩3分の角部屋1LDKが3000万円台♪",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.99,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22312544/"
+      },
+      "property_b": {
+        "name": "青葉台４（渋谷駅） 3880万円",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21046812/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【即内見可・定休日無し】◇6階部分の角住戸！◆内装リノベーション実施！",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22287042/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22285299/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【即内見可・定休日無し】◇6階部分の角住戸！◆内装リノベーション実施！",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22287042/"
+      },
+      "property_b": {
+        "name": "◆◆12日（土）・13日（日）の当日見学OK◆◆ペット×新規リノベ",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22322871/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "リフォーム済■ペット飼育可■複数路線利用可「五反田」駅まで徒歩3分■ＷＩＣ",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21153469/"
+      },
+      "property_b": {
+        "name": "☆学芸大学駅徒歩10分☆専用庭付き50㎡超1LDK♪休日は自分だけのお庭でのんびり",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 50.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22310824/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【月々10万円～】五反田駅歩2分の1LDK 賃貸と比較してみてください",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22365471/"
+      },
+      "property_b": {
+        "name": "☆学芸大学駅徒歩10分☆専用庭付き50㎡超1LDK♪休日は自分だけのお庭でのんびり",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 50.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22310824/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "開放感のある角住戸。ライフスタイルに合わせて２LDKにリフォーム可能です♪",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 46.05,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21164347/"
+      },
+      "property_b": {
+        "name": "☆学芸大学駅徒歩10分☆専用庭付き50㎡超1LDK♪休日は自分だけのお庭でのんびり",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 50.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22310824/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "東品川公園に隣接した立地です。WIC・SIC等、収納も充実したお部屋です！",
+        "price_jpy": 45800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22365535/"
+      },
+      "property_b": {
+        "name": "憧れの青葉台アドレス♪「渋谷駅」まで徒歩14分！物件カタログ送ります♪",
+        "price_jpy": 45800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.88,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22365934/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 45800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.48,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22285296/"
+      },
+      "property_b": {
+        "name": "憧れの青葉台アドレス♪「渋谷駅」まで徒歩14分！物件カタログ送ります♪",
+        "price_jpy": 45800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.88,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22365934/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
