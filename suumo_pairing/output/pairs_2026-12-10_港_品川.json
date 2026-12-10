@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-10",
+  "area_pair_used": "港区-品川区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "令和6年1月リフォーム済み御殿山に佇むヴィンテージマンション",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 43.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21693896/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "３駅５路線利用可■新規リフォーム済■ＴＶモニターインターホン■浄水器付き",
+        "price_jpy": 46800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22177139/"
+      },
+      "property_b": {
+        "name": "山手線「五反田駅」徒歩9分「高輪台駅」も5分！南向きの1LDKです 資料だけでも",
+        "price_jpy": 46800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22365389/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "☆「五反田」駅徒歩3分☆目黒川沿いに暮らす、42.30㎡のリノベ済み角部屋1LDK♪",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22365501/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22162794/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22270057/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "・五反田駅徒歩8分 ・3方角部屋につき陽当たり、通風良好",
+        "price_jpy": 54800000,
+        "room_type": "2LDK",
+        "area_sqm": 44.15,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21798859/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "五反田駅より徒歩３分■リノベーション物件■南西リビング■角部屋■食洗機付",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22308287/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆有栖川公園歩約4分◆麻布十番・広尾・六本木が生活圏◆最上階角住戸",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22240463/"
+      },
+      "property_b": {
+        "name": "≪いまからのご見学可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 54800000,
+        "room_type": "1LDK",
+        "area_sqm": 42.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22269302/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "西麻布の静かな住環境×南東向き住戸～2017年耐震補強工事実施～",
+        "price_jpy": 56000000,
+        "room_type": "2LDK",
+        "area_sqm": 68.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21695145/"
+      },
+      "property_b": {
+        "name": "「不動前」駅徒歩1分 不動前商店街に面したマンションです。資料請求OK",
+        "price_jpy": 55980000,
+        "room_type": "2LDK",
+        "area_sqm": 60.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22380349/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "【室内丁寧にお使いです】豊富な収納と使いやすい間取りが魅力。充実の設備仕様",
+        "price_jpy": 59800000,
+        "room_type": "2LDK",
+        "area_sqm": 47.52,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22145380/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
