@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-11",
+  "area_pair_used": "新宿区-豊島区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "下落合駅徒歩3分☆駅まで一本道♪スーパー・コンビニが途中に！43㎡の1LDK",
+        "price_jpy": 34990000,
+        "room_type": "1LDK",
+        "area_sqm": 43.65,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372469/"
+      },
+      "property_b": {
+        "name": "上池袋３（北池袋駅） 3498万円",
+        "price_jpy": 34980000,
+        "room_type": "2DK",
+        "area_sqm": 41.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21134577/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「落合南長崎」駅徒歩2分 三方向角部屋の二面バルコニー付き トランクルーム有",
+        "price_jpy": 34990000,
+        "room_type": "2LDK",
+        "area_sqm": 40.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22334733/"
+      },
+      "property_b": {
+        "name": "上池袋３（北池袋駅） 3498万円",
+        "price_jpy": 34980000,
+        "room_type": "2DK",
+        "area_sqm": 41.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21134577/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 34990000,
+        "room_type": "2LDK",
+        "area_sqm": 40.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22341106/"
+      },
+      "property_b": {
+        "name": "上池袋３（北池袋駅） 3498万円",
+        "price_jpy": 34980000,
+        "room_type": "2DK",
+        "area_sqm": 41.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21134577/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【新宿駅直通13分！】「落合南長崎駅」徒歩8分！新宿区で魅力の3680万円♪",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22342666/"
+      },
+      "property_b": {
+        "name": "要町１（要町駅） 3680万円",
+        "price_jpy": 36800000,
+        "room_type": "2DK",
+        "area_sqm": 46.63,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21769977/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "ビッグターミナル「新宿」駅徒歩14分！「新宿御苑前」駅に徒歩4分です！",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 57.43,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372513/"
+      },
+      "property_b": {
+        "name": "【借地権】「池袋駅」東口7分のデザイナーズメゾネットです！物件カタログ有♪",
+        "price_jpy": 41800000,
+        "room_type": "2DK",
+        "area_sqm": 70.18,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22379889/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆早稲田エリアで駅徒歩1分☆新規リノベ済♪49㎡の2LDK!",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 49.09,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22378918/"
+      },
+      "property_b": {
+        "name": "〈購入者特典〉弊社から当物件のご成約でアフターサービス最長10年に！",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.15,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21975556/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪いまからのご見学可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.38,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22350035/"
+      },
+      "property_b": {
+        "name": "〈購入者特典〉弊社から当物件のご成約でアフターサービス最長10年に！",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.15,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21975556/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「中井駅」駅北口出て目の前の物件です。見る価値あります。",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 53.26,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372480/"
+      },
+      "property_b": {
+        "name": "室内リノベーション物件（令和8年8月完成）×新耐震基準×3方角部屋",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 43.11,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21272680/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【リフォーム完了・即日見学対応可能】南向き住戸",
+        "price_jpy": 44800000,
+        "room_type": "2LDK",
+        "area_sqm": 53.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21917705/"
+      },
+      "property_b": {
+        "name": "室内リノベーション物件（令和8年8月完成）×新耐震基準×3方角部屋",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 43.11,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21272680/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■三井のリハウス■陽当り良好な南向き住戸全居室に収納スペースを確保",
+        "price_jpy": 44800000,
+        "room_type": "2LDK",
+        "area_sqm": 53.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20934012/"
+      },
+      "property_b": {
+        "name": "室内リノベーション物件（令和8年8月完成）×新耐震基準×3方角部屋",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 43.11,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_21272680/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
