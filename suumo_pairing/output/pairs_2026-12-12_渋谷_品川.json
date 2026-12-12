@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-12",
+  "area_pair_used": "渋谷区-品川区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "3駅複数路線可■新規リノベーション■駐輪場、バイク置場有■エレベーター有",
+        "price_jpy": 32800000,
+        "room_type": "1DK",
+        "area_sqm": 33.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22356341/"
+      },
+      "property_b": {
+        "name": "■見学予約受付中■京浜東北線「大井町」駅徒歩1分■内装リノベーション済",
+        "price_jpy": 32800000,
+        "room_type": "2DK",
+        "area_sqm": 30.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21988646/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "3駅複数路線可■新規リノベーション■駐輪場、バイク置場有■エレベーター有",
+        "price_jpy": 32800000,
+        "room_type": "1DK",
+        "area_sqm": 33.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22356341/"
+      },
+      "property_b": {
+        "name": "大井町駅徒歩１分■即入居可■リフォーム済■２路線以上利用可■エレベーター有",
+        "price_jpy": 32800000,
+        "room_type": "2DK",
+        "area_sqm": 30.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22240861/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "3駅複数路線可■新規リノベーション■駐輪場、バイク置場有■エレベーター有",
+        "price_jpy": 32800000,
+        "room_type": "1DK",
+        "area_sqm": 33.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22356341/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 32800000,
+        "room_type": "2DK",
+        "area_sqm": 30.78,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22009181/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～都心へのアクセスと暮らしやすさを兼ね備えた住環境～",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22305597/"
+      },
+      "property_b": {
+        "name": "＼見学予約受付中／■6路線2駅利用可■7階部分角住戸につき採光良好！",
+        "price_jpy": 35800000,
+        "room_type": "2DK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22276843/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～都心へのアクセスと暮らしやすさを兼ね備えた住環境～",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22305597/"
+      },
+      "property_b": {
+        "name": "角住戸につき開放感があり通風良好　×　６路線２駅利用可能な利便性",
+        "price_jpy": 35800000,
+        "room_type": "2DK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22236952/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～都心へのアクセスと暮らしやすさを兼ね備えた住環境～",
+        "price_jpy": 35800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22305597/"
+      },
+      "property_b": {
+        "name": "【　目黒ハイホーム　】アクセス良好◎開放感のある角住戸！通風良好な2DK",
+        "price_jpy": 35800000,
+        "room_type": "2DK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22268985/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "property_b": {
+        "name": "☆人気の目黒エリア☆駅徒歩3分の角部屋1LDKが3000万円台♪",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.99,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22312544/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22310861/"
+      },
+      "property_b": {
+        "name": "☆人気の目黒エリア☆駅徒歩3分の角部屋1LDKが3000万円台♪",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.99,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22312544/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22310861/"
+      },
+      "property_b": {
+        "name": "2階部分・角部屋、全室採光設計の明るく開放感あるお部屋。内装リフォーム済",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.99,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21925114/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "property_b": {
+        "name": "複数路線利用可能■角部屋■開放感有■眺望・陽当り良好■内装リノベーション",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22376822/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
