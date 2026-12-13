@@ -1,0 +1,191 @@
+{
+  "run_date": "2026-12-13",
+  "area_pair_used": "港区-世田谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [
+    "insufficient_candidates"
+  ],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1LDK",
+        "area_sqm": 42.47,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21873462/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "≪本日見学OK≫アクセス三軒茶屋♪リノベ済×角部屋×エレベーター×南向き♪",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 37.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22095784/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "『新宿』まで最短10分！急行停車「経堂駅」が最寄りです ペットと暮らせる1LDK",
+        "price_jpy": 39990000,
+        "room_type": "2DK",
+        "area_sqm": 45.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22365972/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "憧れの三軒茶屋エリア 南向きのお部屋が日々に温かみを与えます！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.32,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22311133/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "渋谷へ15分！「用賀駅」徒歩6分 用賀商店街や駅直結の東急ストアも便利です",
+        "price_jpy": 43800000,
+        "room_type": "2DK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22400219/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 43800000,
+        "room_type": "2DK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22292918/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "【即内見可・定休日無し】◇南西向き・角部屋◆室内リノベーション実施",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.32,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21990368/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「広尾駅」10分・緑豊かな南麻布！プラチナ通りや麻布十番商店街も身近です",
+        "price_jpy": 44990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.54,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22312031/"
+      },
+      "property_b": {
+        "name": "■9階南西角住戸につき採光良好！■内装リフォーム実施済み",
+        "price_jpy": 45000000,
+        "room_type": "1LDK",
+        "area_sqm": 45.18,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22276846/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「広尾駅」10分・緑豊かな南麻布！プラチナ通りや麻布十番商店街も身近です",
+        "price_jpy": 44990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.54,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22312031/"
+      },
+      "property_b": {
+        "name": "上北沢駅徒歩6分！陽当たり・眺望良好♪【　サンシルバー上北沢　】",
+        "price_jpy": 45000000,
+        "room_type": "1LDK",
+        "area_sqm": 45.18,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22312911/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【即内見可・定休日無し】◇4階部分・南向き！◆リノベーション実施！",
+        "price_jpy": 44990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.54,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22294590/"
+      },
+      "property_b": {
+        "name": "■9階南西角住戸につき採光良好！■内装リフォーム実施済み",
+        "price_jpy": 45000000,
+        "room_type": "1LDK",
+        "area_sqm": 45.18,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22276846/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
