@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-14",
+  "area_pair_used": "新宿区-渋谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【新宿駅直通13分！】「落合南長崎駅」徒歩8分！新宿区で魅力の3680万円♪",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22342666/"
+      },
+      "property_b": {
+        "name": "新規内装リノベーション！２階南側バルコニーにつき日照良好！",
+        "price_jpy": 36800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22242317/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『Skyline Luxury』～都心を見晴らす洗礼、光と景観を愉しむ～",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21833881/"
+      },
+      "property_b": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22410155/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『Skyline Luxury』～都心を見晴らす洗礼、光と景観を愉しむ～",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21833881/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「新宿御苑前」徒歩6分☆犬猫2匹まで飼育可♪10階のリノベ済1LDK!",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372533/"
+      },
+      "property_b": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22410155/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「新宿御苑前」徒歩6分☆犬猫2匹まで飼育可♪10階のリノベ済1LDK!",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372533/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「中井駅」駅北口出て目の前の物件です。見る価値あります。",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 53.26,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372480/"
+      },
+      "property_b": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【リフォーム完了・即日見学対応可能】南向き住戸",
+        "price_jpy": 44800000,
+        "room_type": "2LDK",
+        "area_sqm": 53.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21917705/"
+      },
+      "property_b": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■三井のリハウス■陽当り良好な南向き住戸全居室に収納スペースを確保",
+        "price_jpy": 44800000,
+        "room_type": "2LDK",
+        "area_sqm": 53.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20934012/"
+      },
+      "property_b": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～南向き日当り良好　令和3年3月リノベーション履歴有～",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 44.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21127620/"
+      },
+      "property_b": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 44800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "野村の仲介プラスおすすめ物件／神楽坂駅まで徒歩9分！",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 33.32,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22365835/"
+      },
+      "property_b": {
+        "name": "◇幡ヶ谷駅徒歩1分×専用テラス。三井不動産旧分譲「パークリュクス」◇",
+        "price_jpy": 49800000,
+        "room_type": "1DK",
+        "area_sqm": 28.41,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21976071/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
