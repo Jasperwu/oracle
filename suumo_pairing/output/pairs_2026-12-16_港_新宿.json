@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-16",
+  "area_pair_used": "港区-新宿区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "◆◆弊社売主物件◆◆月々支払い105，673円",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 33.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22413810/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "◆◆弊社売主物件◆◆月々支払い105，673円",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 33.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22413810/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22178181/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "【西新宿エリア×駅徒歩4分】フルリノベ物件。単身者の最適解",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22121424/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "新大久保駅徒歩10分☆大久保駅徒歩5分♪スーパー徒歩1分で毎日の買い物が便利",
+        "price_jpy": 40000000,
+        "room_type": "2LDK",
+        "area_sqm": 42.39,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372567/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "西新宿五丁目駅徒歩4分！WIC付き、機能的なリノベーション1DK",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22371923/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「浜松町」7分 1階には23時まで営業のまいばすけっとあり！資料送ります♪",
+        "price_jpy": 40800000,
+        "room_type": "1DK",
+        "area_sqm": 30.3,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22409891/"
+      },
+      "property_b": {
+        "name": "新宿中央公園至近！都心の利便性と緑を愉しむリノベ1LDK",
+        "price_jpy": 40800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22414006/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "☆駅徒歩1分☆12階ルーフバルコニー付き♪晴れた日は富士山ビュー！",
+        "price_jpy": 43800000,
+        "room_type": "1DK",
+        "area_sqm": 32.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22146793/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "～12階部分ならではの開放的な眺望が魅力的なお部屋です～",
+        "price_jpy": 43800000,
+        "room_type": "1DK",
+        "area_sqm": 32.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22180712/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "【当社売主】新宿御苑の緑と都心の利便性を享受する、スマートレジデンス",
+        "price_jpy": 43800000,
+        "room_type": "1DK",
+        "area_sqm": 31.87,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22254781/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
