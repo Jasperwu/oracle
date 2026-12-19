@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-19",
+  "area_pair_used": "新宿区-中野区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆山手線「高田馬場」徒歩9分☆南向き・日照良好♪新規リノベ済1LDK！",
+        "price_jpy": 31800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372445/"
+      },
+      "property_b": {
+        "name": "東中野５（落合駅） 3180万円",
+        "price_jpy": 31800000,
+        "room_type": "1DK",
+        "area_sqm": 38.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21667035/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆山手線「高田馬場」徒歩9分☆南向き・日照良好♪新規リノベ済1LDK！",
+        "price_jpy": 31800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372445/"
+      },
+      "property_b": {
+        "name": "本町３（中野新橋駅） 3180万円",
+        "price_jpy": 31800000,
+        "room_type": "1LDK",
+        "area_sqm": 34.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22352495/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆山手線「高田馬場」徒歩9分☆南向き・日照良好♪新規リノベ済1LDK！",
+        "price_jpy": 31800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372445/"
+      },
+      "property_b": {
+        "name": "【即内見可・定休日無し】◇5階・南西向き◆陽あたり・眺望良好！",
+        "price_jpy": 31800000,
+        "room_type": "1DK",
+        "area_sqm": 38.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22369011/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪見学予約＆当日予約OK!≫◆駅徒歩5分×暮らし整う上質リノベ住戸",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 33.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21501667/"
+      },
+      "property_b": {
+        "name": "【売主物件】■駅徒歩2分・中野区■神田川の豊かな自然■リノベーション",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 33.56,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22230688/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "ビッグターミナル「新宿」駅徒歩14分！「新宿御苑前」駅に徒歩4分です！",
+        "price_jpy": 41800000,
+        "room_type": "1LDK",
+        "area_sqm": 57.43,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22372513/"
+      },
+      "property_b": {
+        "name": "中野５（中野駅） 4180万円",
+        "price_jpy": 41800000,
+        "room_type": "2LDK",
+        "area_sqm": 55.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21187072/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「高田馬場駅」徒歩10分☆ルーフバルコニー＆大容量ＷＩＣ付き♪資料だけでも",
+        "price_jpy": 41990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22424274/"
+      },
+      "property_b": {
+        "name": "◇リフォーム物件・空室のお部屋◇即日見学可能、お気軽にお問合せください",
+        "price_jpy": 41990000,
+        "room_type": "1DK",
+        "area_sqm": 35.49,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_20929547/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「高田馬場駅」徒歩10分☆ルーフバルコニー＆大容量ＷＩＣ付き♪資料だけでも",
+        "price_jpy": 41990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22424274/"
+      },
+      "property_b": {
+        "name": "【弊社売主物件】4路線利用可能のマルチアクセス◎",
+        "price_jpy": 41990000,
+        "room_type": "1DK",
+        "area_sqm": 35.49,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_20912855/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「高田馬場駅」徒歩10分☆ルーフバルコニー＆大容量ＷＩＣ付き♪資料だけでも",
+        "price_jpy": 41990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22424274/"
+      },
+      "property_b": {
+        "name": "≪いまからのご対応可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 41990000,
+        "room_type": "1DK",
+        "area_sqm": 35.49,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_21102110/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆早稲田エリアで駅徒歩1分☆新規リノベ済♪49㎡の2LDK!",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 49.09,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22378918/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 59.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22449034/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆早稲田エリアで駅徒歩1分☆新規リノベ済♪49㎡の2LDK!",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 49.09,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22378918/"
+      },
+      "property_b": {
+        "name": "内見無料！送迎無料！FP相談無料！住宅ローン事前審査無料！",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 59.4,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_nakano/nc_22441877/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
