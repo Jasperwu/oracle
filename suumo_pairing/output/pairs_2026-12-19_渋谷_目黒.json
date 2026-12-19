@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-19",
+  "area_pair_used": "渋谷区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "☆憧れの街、広尾に住む♪駅徒歩4分で3880万円！33.71㎡の内装リノベ済み1LDK",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22410155/"
+      },
+      "property_b": {
+        "name": "青葉台４（渋谷駅） 3880万円",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21046812/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.71,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21947744/"
+      },
+      "property_b": {
+        "name": "青葉台４（渋谷駅） 3880万円",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21046812/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "property_b": {
+        "name": "都立大学駅　徒歩3分×2027年1月完成予定　リノベ物件♪",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22199150/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "property_b": {
+        "name": "柿の木坂１（都立大学駅） 3980万円",
+        "price_jpy": 39800000,
+        "room_type": "1K",
+        "area_sqm": 33.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22313379/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "property_b": {
+        "name": "【当社売主】家賃は消えるお金×ローンは残るお金◇脱賃貸を当社でサポート",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22012256/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "property_b": {
+        "name": "■当社売主物件■新規内装リノベ済■１LDK×目黒駅至近×投資用にも",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 31.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21888923/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "property_b": {
+        "name": "「中目黒」駅まで徒歩5分・3駅4路線利用可☆ペット可☆室内大変きれいです☆",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.97,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21103528/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22285299/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "property_b": {
+        "name": "憧れの自由が丘に住む！日当たりのいい南西角部屋・ルーフバルコニー付きです！",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22410185/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "property_b": {
+        "name": "自由が丘駅より徒歩１０分■リノベーション物件■７階南東バルコニー",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22222058/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
