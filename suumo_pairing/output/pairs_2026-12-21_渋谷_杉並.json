@@ -1,0 +1,191 @@
+{
+  "run_date": "2026-12-21",
+  "area_pair_used": "渋谷区-杉並区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [
+    "insufficient_candidates"
+  ],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 42800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "property_b": {
+        "name": "■三井のリハウス■最上階、3階部分の南向き住戸陽当り・通風・眺望良好",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 49.58,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22061482/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 42800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "property_b": {
+        "name": "〈購入者特典〉弊社から当物件のご成約でアフターサービス最長10年に！",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.46,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22069716/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「幡ヶ谷駅」徒歩2分 「代々木上原」も徒歩12分 ペット飼育可能です",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22409814/"
+      },
+      "property_b": {
+        "name": "【北東角住戸×駅徒歩3分】2020年築・2面採光の明るく爽やかなお部屋！",
+        "price_jpy": 49800000,
+        "room_type": "1K",
+        "area_sqm": 34.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22216201/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【即内見可・定休日無し】◇7階・陽当り眺望良好◆室内リノベーション実施",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22422818/"
+      },
+      "property_b": {
+        "name": "◇伊藤忠都市開発（株）分譲　◇2021年4月築　◇「西荻窪」駅 徒歩5分",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22119903/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "代々木上原駅徒歩６分■新規リフォーム済■複数路線利用可■宅配ボックス有",
+        "price_jpy": 59800000,
+        "room_type": "1DK",
+        "area_sqm": 30.08,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22395824/"
+      },
+      "property_b": {
+        "name": "◇伊藤忠都市開発（株）分譲　◇2021年4月築　◇「西荻窪」駅 徒歩5分",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22119903/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "代々木駅徒歩２分■即入居可■リノベーション済■事務所利用可■長期修繕計画有",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22448066/"
+      },
+      "property_b": {
+        "name": "◇伊藤忠都市開発（株）分譲　◇2021年4月築　◇「西荻窪」駅 徒歩5分",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22119903/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～恵比寿二丁目アドレス、東京タワーを望むデザイナーズマンション～",
+        "price_jpy": 59800000,
+        "room_type": "1K",
+        "area_sqm": 31.04,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21742670/"
+      },
+      "property_b": {
+        "name": "◇伊藤忠都市開発（株）分譲　◇2021年4月築　◇「西荻窪」駅 徒歩5分",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.25,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22119903/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【当日ご案内OK】◇フルリノベーション済◇京王線　幡ヶ谷駅10分◇1LDK♪",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.42,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22283190/"
+      },
+      "property_b": {
+        "name": "≪内見予約受付中≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 32800000,
+        "room_type": "2DK",
+        "area_sqm": 42.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22414188/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【当日ご案内OK】◇フルリノベーション済◇京王線　幡ヶ谷駅10分◇1LDK♪",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.42,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22283190/"
+      },
+      "property_b": {
+        "name": "【居住中の為事前予約が必要】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 32800000,
+        "room_type": "2DK",
+        "area_sqm": 42.12,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22441085/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆◆弊社売主物件◆◆月々支払い142，486円",
+        "price_jpy": 53800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22413927/"
+      },
+      "property_b": {
+        "name": "☆ 荻窪駅徒歩８分 ☆野村不動産（株）旧分譲 ☆安心の新耐震基準マンション☆",
+        "price_jpy": 53800000,
+        "room_type": "2DK",
+        "area_sqm": 45.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_suginami/nc_22016289/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
