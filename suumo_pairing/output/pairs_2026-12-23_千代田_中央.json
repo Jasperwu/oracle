@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-23",
+  "area_pair_used": "千代田区-中央区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払105，885円",
+        "price_jpy": 39980000,
+        "room_type": "1LDK",
+        "area_sqm": 37.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22440136/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 31.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22063946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『秋葉原』駅 徒歩8分♪2026年10月内装リフォーム済み♪♪",
+        "price_jpy": 39980000,
+        "room_type": "1LDK",
+        "area_sqm": 37.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22045292/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 31.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22063946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 39980000,
+        "room_type": "1LDK",
+        "area_sqm": 37.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22271890/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 31.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22063946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "麹町３（麹町駅） 4980万円",
+        "price_jpy": 49800000,
+        "room_type": "1K",
+        "area_sqm": 32.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_21970548/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22373663/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "麹町３（麹町駅） 4980万円",
+        "price_jpy": 49800000,
+        "room_type": "1K",
+        "area_sqm": 32.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_21970548/"
+      },
+      "property_b": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払131，892円",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.6,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22418360/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "麹町３（麹町駅） 4980万円",
+        "price_jpy": 49800000,
+        "room_type": "1K",
+        "area_sqm": 32.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_21970548/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.6,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22426908/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "千代田区平河町の所有権物件！麹町駅徒歩3分、眺望・陽当り良好な角部屋です。",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22396117/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22373663/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "千代田区平河町の所有権物件！麹町駅徒歩3分、眺望・陽当り良好な角部屋です。",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22396117/"
+      },
+      "property_b": {
+        "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 41.36,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22270942/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "千代田区平河町の所有権物件！麹町駅徒歩3分、眺望・陽当り良好な角部屋です。",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22396117/"
+      },
+      "property_b": {
+        "name": "浜町駅より徒歩４分■リノベーション物件■ＷＩＣ付■３駅３路線利用可能",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22328714/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "千代田区平河町の所有権物件！麹町駅徒歩3分、眺望・陽当り良好な角部屋です。",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 43.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chiyoda/nc_22396117/"
+      },
+      "property_b": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払131，892円",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.6,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_chuo/nc_22418360/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
