@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-24",
+  "area_pair_used": "品川区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【　シャンボール第2南品川　】最寄り駅徒歩2分の好立地！南向きのリノベ住戸",
+        "price_jpy": 33800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21737437/"
+      },
+      "property_b": {
+        "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+        "price_jpy": 33800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22458918/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【月々9万円～】☆大井町・鮫洲駅が徒歩8分以内☆ 再開発エリア・新規リノベ",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.96,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22419396/"
+      },
+      "property_b": {
+        "name": "都立大学駅　徒歩3分×2027年1月完成予定　リノベ物件♪",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22199150/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "２路線3駅利用可能の立地！新規リノベーション物件！",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.23,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22062474/"
+      },
+      "property_b": {
+        "name": "≪当日内見予約可能≫神泉駅徒歩7分！渋谷も歩ける上質リノベ空間",
+        "price_jpy": 42800000,
+        "room_type": "1LDK",
+        "area_sqm": 35.88,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22439946/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "複数路線利用可能■角部屋■開放感有■眺望・陽当り良好■内装リノベーション",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22376822/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22285299/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "複数路線利用可能■角部屋■開放感有■眺望・陽当り良好■内装リノベーション",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22376822/"
+      },
+      "property_b": {
+        "name": "角部屋■南向きバルコニー■ペニンシュラキッチン■リノベーション■６階部分",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22456688/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "複数路線利用可能■角部屋■開放感有■眺望・陽当り良好■内装リノベーション",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22376822/"
+      },
+      "property_b": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払113，856円",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22413645/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪本日見学出来ます≫6階角住戸に注ぐ陽光、眺望と開放感を愉しむリノベ空間",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22369765/"
+      },
+      "property_b": {
+        "name": "■■　即！夜も見学可　■■提携銀行55以上・LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22285299/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪本日見学出来ます≫6階角住戸に注ぐ陽光、眺望と開放感を愉しむリノベ空間",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22369765/"
+      },
+      "property_b": {
+        "name": "角部屋■南向きバルコニー■ペニンシュラキッチン■リノベーション■６階部分",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22456688/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪本日見学出来ます≫6階角住戸に注ぐ陽光、眺望と開放感を愉しむリノベ空間",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 46.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22369765/"
+      },
+      "property_b": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払113，856円",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22413645/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "山手線「五反田駅」徒歩9分「高輪台駅」も5分！南向きの1LDKです 資料だけでも",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22409675/"
+      },
+      "property_b": {
+        "name": "都立大学駅徒歩3分×南西南東角住戸×南西向きのお部屋",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 31.97,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21915678/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
