@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-25",
+  "area_pair_used": "港区-品川区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫ペット飼育可♪◆駅徒歩３分♪新規リノベーション済♪",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21213938/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "城南五山「御殿山」エリア！南向きの開放的な眺望×リノベーション済み物件",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 43.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22422820/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "リフォーム済■ペット飼育可■複数路線利用可「五反田」駅まで徒歩3分■ＷＩＣ",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21153469/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "◆◆◆弊社売主物件◆◆駅チカ3分リノベ済♪広さを愉しむ15.7帖のLDK",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22413754/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫ペット飼育可♪◆駅徒歩３分♪新規リノベーション済♪",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21213938/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "城南五山「御殿山」エリア！南向きの開放的な眺望×リノベーション済み物件",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 43.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22422820/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "リフォーム済■ペット飼育可■複数路線利用可「五反田」駅まで徒歩3分■ＷＩＣ",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21153469/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "◆◆◆弊社売主物件◆◆駅チカ3分リノベ済♪広さを愉しむ15.7帖のLDK",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 45.35,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22413754/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "開放感溢れるルーフバルコニー付！2駅4路線利用可能×フルリノベーション！",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 43.85,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_21765068/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■平成27年フルリノベーション実施済み■室内コンディション良好です！",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.64,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22396161/"
+      },
+      "property_b": {
+        "name": "【即日内覧できます！】大森駅徒歩7分♪スーパーまで約40m☆資料送ります♪",
+        "price_jpy": 43800000,
+        "room_type": "2LDK",
+        "area_sqm": 46.62,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinagawa/nc_22491656/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
