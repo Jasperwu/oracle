@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-26",
+  "area_pair_used": "新宿区-豊島区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "山手線【新大久保駅】歩4分♪新宿区で3199万円!ペット可のリノベ住戸!",
+        "price_jpy": 31990000,
+        "room_type": "1DK",
+        "area_sqm": 42.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22505674/"
+      },
+      "property_b": {
+        "name": "東池袋５（新大塚駅） 3200万円",
+        "price_jpy": 32000000,
+        "room_type": "1DK",
+        "area_sqm": 37.73,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22403280/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『Skyline Luxury』～都心を見晴らす洗礼、光と景観を愉しむ～",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21833881/"
+      },
+      "property_b": {
+        "name": "【当社売主】山手線大塚駅徒歩6分。都心を自在に暮らすリノベーション1LDK。",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22301876/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『Skyline Luxury』～都心を見晴らす洗礼、光と景観を愉しむ～",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21833881/"
+      },
+      "property_b": {
+        "name": "「池袋」へ歩いて行ける距離感！在宅ワークも捗る南東角部屋♪資料だけでも",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22422109/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "『Skyline Luxury』～都心を見晴らす洗礼、光と景観を愉しむ～",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.2,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21833881/"
+      },
+      "property_b": {
+        "name": "南大塚３（大塚駅） 3880万円",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22223950/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆見学予約受付中◆東新宿駅、西武新宿駅、大久保駅、新大久保駅利用可能！",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 46.51,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20765366/"
+      },
+      "property_b": {
+        "name": "【当社売主】山手線大塚駅徒歩6分。都心を自在に暮らすリノベーション1LDK。",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22301876/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆見学予約受付中◆東新宿駅、西武新宿駅、大久保駅、新大久保駅利用可能！",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 46.51,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20765366/"
+      },
+      "property_b": {
+        "name": "「池袋」へ歩いて行ける距離感！在宅ワークも捗る南東角部屋♪資料だけでも",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22422109/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆見学予約受付中◆東新宿駅、西武新宿駅、大久保駅、新大久保駅利用可能！",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 46.51,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_20765366/"
+      },
+      "property_b": {
+        "name": "南大塚３（大塚駅） 3880万円",
+        "price_jpy": 38800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.53,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22223950/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「新宿三丁目」駅徒歩6分　南向き・陽当り良好、1LDKリフォーム実施",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.14,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22448630/"
+      },
+      "property_b": {
+        "name": "◆◆26日（土）・27日（日）の当日見学OK◆◆月々支払105，408円",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 34.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22496625/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【西新宿エリア×駅徒歩4分】フルリノベ物件。単身者の最適解",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22121424/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 38.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22438557/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【西新宿エリア×駅徒歩4分】フルリノベ物件。単身者の最適解",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22121424/"
+      },
+      "property_b": {
+        "name": "新生活応援企画。12月末日迄、成約特典。詳細はプレゼント欄をご確認ください！",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 38.31,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_toshima/nc_22471242/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
