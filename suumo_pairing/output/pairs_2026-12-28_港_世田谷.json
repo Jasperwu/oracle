@@ -1,0 +1,191 @@
+{
+  "run_date": "2026-12-28",
+  "area_pair_used": "港区-世田谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [
+    "insufficient_candidates"
+  ],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫ペット飼育可♪◇新規内装リノベーション物件♪",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 35.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22213925/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "【パラスト自由が丘】ペット2匹まで飼育可能な1LDKの居住空間～WIC付～",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 35.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22093661/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫ペット飼育可♪◇新規内装リノベーション物件♪",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 35.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22213925/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "【パラスト自由が丘】ペット2匹まで飼育可能な1LDKの居住空間～WIC付～",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 35.7,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22093661/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "『新宿』まで最短10分！急行停車「経堂駅」が最寄りです ペットと暮らせる1LDK",
+        "price_jpy": 39990000,
+        "room_type": "2DK",
+        "area_sqm": 45.55,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22475512/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "オオゼキ徒歩1分☆駒沢大学駅5分♪遮音・断熱に優れた二重サッシ仕様です！",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22462421/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "複数路線利用可能■南東向き■専用庭付■リノベーション物件■陽当たり良好",
+        "price_jpy": 43800000,
+        "room_type": "1LDK",
+        "area_sqm": 34.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21893394/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 43800000,
+        "room_type": "2DK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22292918/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【　マリンシティダイヤモンドパレス　】陽当りの良い南向き1LDKの角住戸♪",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22058324/"
+      },
+      "property_b": {
+        "name": "駅徒歩1分。渋谷1駅の利便性×フルリノベの上質空間。48㎡超のゆとりある1LDK",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 48.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21709446/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "３駅５路線利用可■新規リフォーム済■ＴＶモニターインターホン■浄水器付き",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22177139/"
+      },
+      "property_b": {
+        "name": "駅徒歩1分。渋谷1駅の利便性×フルリノベの上質空間。48㎡超のゆとりある1LDK",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 48.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21709446/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "―　always ON YOUR SIDE　―穏やかで充実・安心の暮らし",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_20856683/"
+      },
+      "property_b": {
+        "name": "■東急田園都市線「三軒茶屋」駅徒歩12分■13帖のLDK",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.87,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21982617/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
