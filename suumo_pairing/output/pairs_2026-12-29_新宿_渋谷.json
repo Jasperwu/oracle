@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-29",
+  "area_pair_used": "新宿区-渋谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "「新宿三丁目」駅徒歩6分　南向き・陽当り良好、1LDKリフォーム実施",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.14,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22448630/"
+      },
+      "property_b": {
+        "name": "最上階×眺望良好　～駅近立地で叶える快適な都心生活～",
+        "price_jpy": 39800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.66,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22364863/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22178181/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22457149/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【西新宿エリア×駅徒歩4分】フルリノベ物件。単身者の最適解",
+        "price_jpy": 39990000,
+        "room_type": "1DK",
+        "area_sqm": 30.8,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22121424/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22457149/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【2日から営業】☆早稲田エリアで駅徒歩1分☆新規リノベ済♪49㎡の2LDK!",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 49.09,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22519979/"
+      },
+      "property_b": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 42800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "オープンハウス開催（予約制）お気軽にお問合せください。",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 40.94,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_78807593/"
+      },
+      "property_b": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～神楽坂の街並みを日常に　都心の利便性を享受する住空間～",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 36.34,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_21843980/"
+      },
+      "property_b": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆当日案内OK◆頭金0円可◆駅１分◆新耐震◆管理体制◎◆オートロックあり",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 40.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22282005/"
+      },
+      "property_b": {
+        "name": "【即日内覧予約可】売主グループ直接販売リノベーション物件／ペット飼育相談",
+        "price_jpy": 49980000,
+        "room_type": "1LDK",
+        "area_sqm": 34.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21946642/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "◆当日案内OK◆頭金0円可◆駅１分◆新耐震◆管理体制◎◆オートロックあり",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 40.06,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22282005/"
+      },
+      "property_b": {
+        "name": "◆◆年末年始も内見予約受付中◆◆月々支払い132，396円",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 32.69,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22498408/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪いまからのご見学可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49990000,
+        "room_type": "1DK",
+        "area_sqm": 30.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22454671/"
+      },
+      "property_b": {
+        "name": "【即日内覧予約可】売主グループ直接販売リノベーション物件／ペット飼育相談",
+        "price_jpy": 49980000,
+        "room_type": "1LDK",
+        "area_sqm": 34.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21946642/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "≪いまからのご見学可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
+        "price_jpy": 49990000,
+        "room_type": "1DK",
+        "area_sqm": 30.24,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shinjuku/nc_22454671/"
+      },
+      "property_b": {
+        "name": "北参道駅徒歩２分■複数路線利用可■１ＬＤＫ■リノベーション済■管理体制良好",
+        "price_jpy": 49990000,
+        "room_type": "1LDK",
+        "area_sqm": 32.69,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22283878/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
