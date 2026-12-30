@@ -1,0 +1,189 @@
+{
+  "run_date": "2026-12-30",
+  "area_pair_used": "港区-渋谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39980000,
+        "room_type": "1K",
+        "area_sqm": 38.03,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21532034/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.1,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22457149/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "【2日から営業】エレベータ無しだからこの価格 代々木八幡駅徒歩7分のペット可",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22080677/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 33.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22486622/"
+      },
+      "property_b": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■南東角住戸、運河を臨みます■家具・エアコン付■敷地内駐車場空き有！",
+        "price_jpy": 54990000,
+        "room_type": "1LDK",
+        "area_sqm": 47.47,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21697340/"
+      },
+      "property_b": {
+        "name": "■売主グループ会社につき優先案内可能■内覧予約の方に限定資料さしあげます",
+        "price_jpy": 54990000,
+        "room_type": "2LDK",
+        "area_sqm": 47.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_20881446/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "～恵比寿二丁目アドレス、東京タワーを望むデザイナーズマンション～",
+        "price_jpy": 59800000,
+        "room_type": "1K",
+        "area_sqm": 31.04,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21742670/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "代々木駅徒歩２分■即入居可■リノベーション済■事務所利用可■長期修繕計画有",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22448066/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "駅徒歩2分の好立地！耐震補強工事実施済！新規内装フルリノベーション！",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22445795/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "【1/4～1/11 即日内覧会開催】リノベ済み×東向き住戸×1LDK♪",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 37.37,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22528283/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 38.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22270056/"
+      },
+      "property_b": {
+        "name": "充実のＷＩＣで空間広々！都心感と緑豊かな住環境を享受する１ＬＤＫ。",
+        "price_jpy": 59800000,
+        "room_type": "1LDK",
+        "area_sqm": 41.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21883383/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
