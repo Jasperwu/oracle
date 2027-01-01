@@ -1,0 +1,191 @@
+{
+  "run_date": "2027-01-01",
+  "area_pair_used": "渋谷区-世田谷区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [
+    "insufficient_candidates"
+  ],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【2日から営業】「新宿」歩9分「代々木」歩5分♪3千万円台☆渋谷区アドレス",
+        "price_jpy": 32800000,
+        "room_type": "1DK",
+        "area_sqm": 33.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22475318/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫当日予約OK!◆新規内装リノベーション物件♪",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 34.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21875283/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "3駅複数路線可■新規リノベーション■駐輪場、バイク置場有■エレベーター有",
+        "price_jpy": 32800000,
+        "room_type": "1DK",
+        "area_sqm": 33.21,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22356341/"
+      },
+      "property_b": {
+        "name": "≪本日見学出来ます≫当日予約OK!◆新規内装リノベーション物件♪",
+        "price_jpy": 32800000,
+        "room_type": "1LDK",
+        "area_sqm": 34.02,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21875283/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "～快適な毎日を支える利便性豊かな立地　都心の利便性を享受する住空間～",
+        "price_jpy": 42800000,
+        "room_type": "2DK",
+        "area_sqm": 46.98,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22361993/"
+      },
+      "property_b": {
+        "name": "【弊社売主】新規リノベーション×大規模マンション×人気の成城アドレス",
+        "price_jpy": 42800000,
+        "room_type": "2LDK",
+        "area_sqm": 57.57,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21478094/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "【2日から営業】エレベータ無しだからこの価格 代々木八幡駅徒歩7分のペット可",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22080677/"
+      },
+      "property_b": {
+        "name": "【2日から営業】オオゼキ1分 駒沢大学駅5分 遮音/断熱に優れた二重サッシ仕様",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22462421/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42980000,
+        "room_type": "1LDK",
+        "area_sqm": 40.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071876/"
+      },
+      "property_b": {
+        "name": "【2日から営業】オオゼキ1分 駒沢大学駅5分 遮音/断熱に優れた二重サッシ仕様",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 42.9,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22462421/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 47.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22248470/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "【2日から営業】「駒沢大学」7分三軒茶屋も生活圏 東京タワーを望む12階/角住戸",
+        "price_jpy": 49800000,
+        "room_type": "1LDK",
+        "area_sqm": 45.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22469513/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "価格変更【本日内覧可能】ペット可×角部屋×南向き×楽器相談×フルリノベ",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 47.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22340637/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "住替応援キャンペーン/売主グループ直接販売リノベーション物件!",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 50.76,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_21946641/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "4階東南角部屋につき日当たり通風良好×総戸数46戸もあり、安心の管理体制",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 42.0,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21400467/"
+      },
+      "property_b": {
+        "name": "新規リノベーション完工済！仕様設備充実！ペット飼育相談可",
+        "price_jpy": 49800000,
+        "room_type": "2LDK",
+        "area_sqm": 47.92,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_setagaya/nc_22243553/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
