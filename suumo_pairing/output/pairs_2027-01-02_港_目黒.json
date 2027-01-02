@@ -1,0 +1,189 @@
+{
+  "run_date": "2027-01-02",
+  "area_pair_used": "港区-目黒区",
+  "new_pairs_found": 10,
+  "target_range": "8-10",
+  "warnings": [],
+  "pairs": [
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 31.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21015510/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "◆◆年末年始も内見予約受付中◆◆月々支払105，673円",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 31.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22496676/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "＼見学予約受付中／■角住戸につき採光良好！■内装一部リフォーム実施済み",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22366487/"
+      },
+      "property_b": {
+        "name": "目黒２（目黒駅） 3990万円",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 31.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21128044/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "－３駅５路線利用可能×４階角住戸－",
+        "price_jpy": 39900000,
+        "room_type": "2DK",
+        "area_sqm": 36.67,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21720116/"
+      },
+      "property_b": {
+        "name": "◆◆年末年始も内見予約受付中◆◆月々支払105，673円",
+        "price_jpy": 39900000,
+        "room_type": "1LDK",
+        "area_sqm": 31.75,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22496676/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "【2日から営業】憧れの自由が丘に住む♪南西角部屋/ルーフバルコニー付き",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22410185/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22285299/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "自由が丘駅より徒歩１０分■リノベーション物件■７階南東バルコニー",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22222058/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "角部屋■南向きバルコニー■ペニンシュラキッチン■リノベーション■６階部分",
+        "price_jpy": 42990000,
+        "room_type": "2LDK",
+        "area_sqm": 43.68,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22456688/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "■■■■　年末年始も受付中！！　■■■■LINE対応可／可以用中文服務",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 36.28,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_21668439/"
+      },
+      "property_b": {
+        "name": "【室内写真充実】＼新規フルリノベーション済！／ペット飼育可マンション",
+        "price_jpy": 42990000,
+        "room_type": "1LDK",
+        "area_sqm": 35.59,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_22279573/"
+      },
+      "price_ratio": 1.0
+    },
+    {
+      "tier": "入門層",
+      "property_a": {
+        "name": "３駅５路線利用可■新規リフォーム済■ＴＶモニターインターホン■浄水器付き",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 39.5,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_minato/nc_22177139/"
+      },
+      "property_b": {
+        "name": "都立大学駅徒歩3分×南西南東角住戸×南西向きのお部屋",
+        "price_jpy": 44800000,
+        "room_type": "1LDK",
+        "area_sqm": 31.97,
+        "url": "https://suumo.jp/ms/chuko/tokyo/sc_meguro/nc_21915678/"
+      },
+      "price_ratio": 1.0
+    }
+  ]
+}
